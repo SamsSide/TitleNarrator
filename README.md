@@ -16,10 +16,19 @@ I made Title Narrator to cut down editing time on PvP boss-style Minecraft serve
 - The same text is not repeated within 3 seconds (configurable), so repeating command blocks don't spam you.
 - `/title clear`, `/title reset` and empty titles are silent.
 
+## Requirements
+
+- Minecraft Java Edition **26.2** (the mod declares `minecraft ~26.2`).
+- [Fabric Loader](https://fabricmc.net/use/) **0.19.5** or newer and [Fabric API](https://modrinth.com/mod/fabric-api).
+- Java **25** or newer.
+- Client only. Nothing is needed on the server.
+- Optional: [YACL](https://modrinth.com/mod/yacl) and [Mod Menu](https://modrinth.com/mod/modmenu) for the settings screen.
+
 ## Installation
 
 1. Install [Fabric Loader](https://fabricmc.net/use/) 0.19.5+ for Minecraft 26.2.
-2. Put [Fabric API](https://modrinth.com/mod/fabric-api) and `title-narrator-<version>.jar` in your `mods` folder.
+2. Download `title-narrator-<version>.jar` from the [Releases](https://github.com/SamsSide/TitleNarrator/releases) page
+   (not the `-sources` jar). Put it and [Fabric API](https://modrinth.com/mod/fabric-api) in your `mods` folder.
 3. Optional: add [YACL](https://modrinth.com/mod/yacl) and [Mod Menu](https://modrinth.com/mod/modmenu) for an in-game settings screen. Without them, edit `config/titlenarrator.json`.
 
 ## The Narrator setting
@@ -80,4 +89,8 @@ Differences between the original spec (`docs/title-narrator-mod-spec.md`) and Mi
 ./gradlew runClient          # dev client with YACL + Mod Menu
 ```
 
-Requires Java 25.
+Requires JDK 25.
+
+## Licence
+
+MIT — see [LICENSE](LICENSE). Author: SamsSide.
